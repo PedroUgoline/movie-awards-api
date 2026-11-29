@@ -1,4 +1,4 @@
-# Razzie Awards API
+# movie-awards
 
 API REST que lê o catálogo de filmes na inicialização e retorna os menores e maiores intervalos, em anos, entre vitórias consecutivas de cada produtor.
 

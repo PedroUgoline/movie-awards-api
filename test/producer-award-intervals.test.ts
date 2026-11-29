@@ -8,7 +8,7 @@ import { createApplication } from '../src/app/create-application.js';
 const route = '/producer-award-intervals';
 
 async function writeCsv(t: TestContext, records: string[]): Promise<string> {
-  const directory = await mkdtemp(join(tmpdir(), 'razzie-awards-'));
+  const directory = await mkdtemp(join(tmpdir(), 'movie-awards-'));
   t.after(() => rm(directory, { recursive: true }));
   const path = join(directory, 'movies.csv');
   await writeFile(path, ['year;title;studios;producers;winner', ...records].join('\n'));
